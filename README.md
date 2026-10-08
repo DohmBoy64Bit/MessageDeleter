@@ -56,7 +56,3 @@ A simple and effective Vencord plugin that allows you to bulk delete your own me
 ## 📝 License
 
 This project is licensed under the GPL-3.0 License.
-
----
-
-*Made with ❤️ for the Vencord community.*
